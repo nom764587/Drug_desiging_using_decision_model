@@ -1,0 +1,4 @@
+SMILES,MW,LogP,HBD,HBA,TPSA,RotBonds,NumRings,ArRings,HeavyAtoms,QED,Lipinski,DrugScore,name,bioactivity_score,target,ic50_nm,PredictedScore,Rank
+OC(=O)c1cnc2ccccc2c1,173.17,1.93,1,2,50.19,1,2,2,13,0.7164,1,81.78,Quinaldic_acid,38,Topoisomerase,2500,80.97666666666667,1
+O=c1cc(-c2ccccc2)oc2cc(O)ccc12,238.24,3.17,1,3,50.44,1,3,3,18,0.708,1,81.42,Flavone,55,Various,800,80.97666666666667,2
+c1ccc2c(c1)ccc(N)c2,143.19,2.42,1,1,26.02,0,2,2,11,0.563,1,79.73,2-Aminonaphthalene,35,Various,3000,80.97666666666667,3
